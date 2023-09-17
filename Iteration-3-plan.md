@@ -1,6 +1,5 @@
 ## Goal
-to be add
-
+The goals are to add authentication system, visitor can only views poll 
 ## Features
 to be add
 
