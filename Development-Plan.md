@@ -41,8 +41,11 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
-|     2     |Each poll has its end date. |
-|           |Users can only vote on active polls.|
+|     2     | Each poll has its end date. |
+|           | Users can only vote on active polls. |
+|     3     | Visitors can only view result of polls. |
+|           | Visitors need to login as user to cast a vote on the poll. |
+
 
 ## Technology and Tools
 
