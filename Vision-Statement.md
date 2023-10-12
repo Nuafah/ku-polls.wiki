@@ -1,35 +1,37 @@
 ## Background
-KU staff and students often want to conduct polls or surveys within KU, or within a unit or organization at KU. The polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas, but they aren't critical (like voting for a representative).
+JongMaiHUB is inspired by our personal experience. There are many times that service venues are not available when we need service because it’s not possible to reserve in advance. Some service venues can be booked in advance, but there might be some inconveniences that prevent us from making an appointment, even if the reasons for these inconveniences are valid and acceptable. However, having a web application that can make appointments with ease and convenience is even better. That’s why we want to create the JongMaiHUB.
 
-The most common poll/survey questions are multiple choice, where the poll taker selects a choice from a list of choices.
 
 ## Vision
-For the KU community who want to conduct surveys and polls open to the community, KU Polls is an easy to use web application that enables people to create or participate in poll and surveys, and view or modify one's choice any time during the polling period.
+For those who want to reserve services, JongMaiHub is a Service Reservation Web Application that allows users to make appointments for various services with their preferred specialists and Service Providers who want to have an online reservation system.
 
-Our application has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.
 
 ## Additional Detail
-The opening and closing dates for each poll/survey question are optional.
-A question is not visible to web visiters before the opening date, and voting or modifying an existing vote is not allowed after the closing date, but the poll/survey and results can be viewed after the closing date.
+JongMaiHUB requires data from service providers and customers. The service providers will provide us with their services and customer account data that will be added by signing up users. The service providers can create service venues and services. The users can create accounts to use our web application.
 
 ## Alternative Products and Solutions
-There are other free web-based applications for conducting polls and surveys. Two such products are:
+There are other web-based applications for Reservations and surveys. Four such products are:
 
-- Google Forms - can have several types of questions including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization.
+- [booking](https://www.booking.com) - Hotel booking web application.
 
-- Survey Monkey - claims to be the world's most popular application for online surveys. It offers a wide variety of forms and templates, including event registration, feedback forms, and evaluation forms.
+- [matchday](https://matchday.co.th) - Sports stadium booking.
 
-These both have limitations or unwanted features.
+- [KU Library Reservation](https://reserve.lib.ku.ac.th) - Library booking for KU students.
 
-- Google Forms is clumsy and a returning visitor cannot see his previously submitted choices, but he can submit new choices if the form settings are set to allow it. Google Forms do not have a setting for automatic start and end dates; the form creator must manually enable/disable responses.
+- [HDmall](https://hdmall.co.th) - Health and beauty service center.
 
-- SurveyMonkey has limits on free forms, including a limit of 10 questions and limit on number of responses.
+booking, matchday and KU Library Rservation shared the same purpose of JongMaiHUB but those applications
+only for specific services.
+
+HDmall has similar functions but different purpose, because HDmall focuses on selling courses but JongMaiHUB focuses on making appointments.
+
 
 ## Main Features
-1. An authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
-2. Authenticated users can submit a response to any poll question during the polling period.
-3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
-4. No responses or change to a response are allowed after a poll's end date.
-5. Poll questions are not visible before a poll's starting date.
-6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll.
-7. Voting may be restricted to people with a KU login.
+1. **Authentication System:** Users can sign up and log in for authentication.
+2. **Service Browsing System:** Users can view the available services along with the available staff and their specialties for each service.
+3. **Service Reservation System:** Users can book the available services and choose the available staff according to their preferences. They can also cancel or reschedule their bookings.
+4. **Service Rating System:** Users can rate services after they use that service.
+5. **Service Management System:** Service Providers can manage their service reservations, for example, cancel customers’ reservations.
+6. **LINE Integration:** Users can interact with JongMaiHUB via LINE.
+7. (Optional) **Google Maps Integration:** Users can view the location of each service.
+8. (Optional) **User Credibility System:** Users will have their credibility that determines how they can book services.
